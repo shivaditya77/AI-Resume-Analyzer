@@ -1,0 +1,5 @@
+camel-ai
+streamlit
+pdfminer.six
+python-docx
+python-dotenv
